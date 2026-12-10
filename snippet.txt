@@ -1,0 +1,20 @@
+<model-viewer src="A2_animation.glb" ar ar-modes="scene-viewer webxr quick-look" camera-controls tone-mapping="neutral" poster="poster.png" shadow-intensity="1.49" environment-image="pillars_1k.hdr" exposure="1.58" shadow-softness="1" min-camera-orbit="auto auto 0.2388m" min-field-of-view="15.67deg" animation-name="action2">
+    <button class="Hotspot" slot="hotspot-1" data-surface="3 0 483 482 479 1720.969 -1304.053 -415.915" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Top compartment</div>
+    </button><button class="Hotspot" slot="hotspot-3" data-surface="2 0 378 357 365 773.387 -933.309 160.922" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Middle compartment</div>
+    </button><button class="Hotspot" slot="hotspot-4" data-surface="1 0 419 418 415 2212.937 -447.136 -1764.801" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Bottom compartment</div>
+    </button><button class="Hotspot" slot="hotspot-5" data-surface="1 0 467 451 466 -50.018 -4176.272 4227.290" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Base</div>
+    </button>
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+    <div id="ar-prompt">
+        <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+    </div>
+</model-viewer>
